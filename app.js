@@ -51,6 +51,10 @@ app.get('/', (req, res) => {
     res.send('Welcome to the server!');
 });
 
+app.get('/ping', (req, res) => {
+    res.status(200).send('pong');
+});
+
 // Đăng nhập với Google
 app.get('/auth/google', passport.authenticate('google', {
     scope: ['profile', 'email']
